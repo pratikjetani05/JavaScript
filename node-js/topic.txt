@@ -1,0 +1,21 @@
+-> What is node js?
+-> Simple hello world code with pacage.json explaination
+-> Moduals in node js 
+-> File handling in node js 
+-> how nodejs works 
+-> Building http server in node js 
+-> handling URL's in nodejs
+-> HTTP Methos
+
+// Till video 9
+
+-> Getting started with express and nodejs
+-> How bersioning works in nodejs?
+-> what is rest api?
+-> Building rest api's using node and express js
+-> introductin to postman for rest api'server
+-> Express middleware
+-> What are HTTP headers in api
+-> HTTP status code
+
+// Till video 17

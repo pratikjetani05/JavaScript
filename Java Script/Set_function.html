@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hello Pratik</h1>
+    <button id="strat">Strat</button>
+    <button id="stop">Stop</button>
+</body>
+<script>
+
+    //set timeout function
+    // const time = () => {
+    //     console.log("pratik");
+    // }
+
+    // setTimeout(time , 2000);
+
+    // const ChangeText = function(){
+    //     document.querySelector('h1').innerHTML="Pj is Here"
+    // }
+
+    // const changeMe = setTimeout(changeMe,2000);
+    //Clear the set time function
+    // document.querySelector('#stop').addEventListener('click',function(){
+    //     clearTimeout(changeMe)
+    //     console.log("stopped");
+    // })
+
+    //set Interval function
+    const sayDate = function(){
+        console.log("Pratik",Date.now());
+    }
+    const intervalId = setInterval(sayDate,1000)
+
+    document.querySelector("#strat").addEventListener('click',function(){
+        console.log("Started");
+        // setInterval(sayDate,100000)
+    })
+
+    document.querySelector("#stop").addEventListener('click',function(){
+        clearInterval(intervalId)
+        console.log("Stopped");
+    })
+   
+</script>
+</html>

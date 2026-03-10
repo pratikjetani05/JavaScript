@@ -1,0 +1,38 @@
+.container{
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 10px;
+    width: 200px;
+    height: 350px;
+    
+}
+
+#display{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid black;
+    width: 85%;
+    
+    text-align: right;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.btn-conatiner{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn{
+    padding: 10px;
+    background-color: rgb(182, 174, 174);
+    color: black;
+    border: 1px solid black;
+    width: 25%;
+    border-radius: 10px;
+    margin: 5px;
+    
+    cursor: pointer;
+
+}

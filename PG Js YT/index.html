@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>DOM</h1>
+     <button id="btn">Click me</button>
+    <p id="text">Hello!</p> 
+
+    <nav class="block">
+        <p class="paragraph"></p>>Welcome to website</p>
+    </nav>
+    <div class="remove">
+        <p class="paragraph"></p>>Welcome to website</p>
+    </div>
+    <div class="block">
+        <h4>My name is <span id="username">Pratik </span></h4>
+        <p class="paragraph">Here is code for you</p>
+        <p><code>console.log("Hey There")</code></p>
+    </div>
+    <script>
+    //   document.getElementById("btn").addEventListener("click", function () {
+    //     document.getElementById("text").textContent = "Text changed!";
+    //   });
+
+    // Query selector
+    /*
+        selectors - first element
+        -tag name
+        -id #
+        -class .
+    */
+
+    //   document.querySelector("#btn").addEventListener("click", function () {
+    //     document.querySelector("#text").textContent = "Text changed!";
+    //   });
+
+    // document.getElementById("username").textContent = "Pratik";
+
+    // document.getElementsByClassName("paragraph")[0].textContent = "Welcome to website";
+    // const el= document.getElementsByClassName("remove")
+    //     for (let i = 0; i < el.length; i++) {
+    //         el.item(i).remove();
+    //     }
+
+
+    // Events Listener
+    
+    // const btn = document.getElementById("btn");
+    // btn.addEventListener("click", function () {
+    //   console.log("clicked");
+    // });
+
+    //Async await
+
+    // async function getData() {
+    //   let result = await fetch("https://jsonplaceholder.typicode.com/posts");
+    //   console.log(await result.json());
+      
+    // }
+
+    // getData()
+
+    //Promise 
+
+    fetch("https://jsonplaceholder.typicode.com/posts")
+    .then((data) => console.log(data))
+    .catch((error) => console.log(error))
+    .finally(console.log("Done!")
+    )
+
+    </script>
+  </body>
+</html>

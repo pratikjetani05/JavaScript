@@ -1,0 +1,7 @@
+What is hooks?
+->Hooks are the functions to use some react features i functional compoenent.
+-> other word Hooks are functions that make functional components work like class compoenents.
+
+What is useState ?
+hooks is a functions to add state in functional compoenent.
+state -> is nothing but just values or variables of your comonent .
